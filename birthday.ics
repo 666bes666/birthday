@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Birthday Invitation//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:beslan-amir-birthday-20260823@openai
+DTSTAMP:20260811T143300Z
+DTSTART;TZID=Europe/Moscow:20260823T180000
+DTEND;TZID=Europe/Moscow:20260823T230000
+SUMMARY:День рождения Беслана и Амира
+LOCATION:Ресторан «Иверия»
+DESCRIPTION:23 августа с 18:00 до 23:00. Стол на имя Беслана. Карта: https://yandex.ru/maps/-/CTWVJ01r
+URL:https://yandex.ru/maps/-/CTWVJ01r
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
